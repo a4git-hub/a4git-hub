@@ -4,6 +4,6 @@
 </picture>
 
 ### Projects
-- 📊 [Lumina Grades](https://github.com/a4git-hub/grade_calculator): live grade tracking and planning, ~100 users
-- 👁️ [NearWork](https://github.com/a4git-hub/NearWork): blink and screen distance measurement with ARKit
-- 🌫️ [AirSense](https://github.com/a4git-hub/airsense-breatheband): wearable air quality monitor
+- [Lumina Grades](https://github.com/a4git-hub/grade_calculator): live grade tracking and planning, ~100 users
+- [NearWork](https://github.com/a4git-hub/NearWork): blink and screen distance measurement with ARKit
+- [AirSense](https://github.com/a4git-hub/airsense-breatheband): wearable air quality monitor
