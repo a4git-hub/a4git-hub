@@ -1,16 +1,13 @@
-## Hi there 👋
+### hey, I'm Aditya 👋
 
-<!--
-**a4git-hub/a4git-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building things that solve real problems, in both software and hardware.
+I'm interested in electrical engineering and computer science.
 
-Here are some ideas to get you started:
+**Projects**
+- [NearWork](https://github.com/a4git-hub/NearWork): iOS app that uses ARKit to measure blink completeness and screen distance (2026 Congressional App Challenge)
+- [AirSense & BreatheBand](https://github.com/a4git-hub/airsense-breatheband): portable air quality and climate monitor with embedded sensors and custom hardware
+- [Grade Calculator](https://github.com/a4git-hub/grade_calculator): a grade calculator written in TypeScript that syncs to Infinite Campus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Swift · TypeScript · JavaScript · Python · Java · C++
+
+**Outside of code and building:** I play and teach piano, play soccer, and draw
