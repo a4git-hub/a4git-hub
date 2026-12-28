@@ -1,13 +1,9 @@
-### hey, I'm Aditya 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img alt="Aditya's profile card" src="light_mode.svg" width="100%">
+</picture>
 
-I like building things that solve real problems, in both software and hardware.
-I'm interested in electrical engineering and computer science.
-
-**Projects**
-- [NearWork](https://github.com/a4git-hub/NearWork): iOS app that uses ARKit to measure blink completeness and screen distance (2026 Congressional App Challenge)
-- [AirSense & BreatheBand](https://github.com/a4git-hub/airsense-breatheband): portable air quality and climate monitor with embedded sensors and custom hardware
-- [Grade Calculator](https://github.com/a4git-hub/grade_calculator): a grade calculator written in TypeScript that syncs to Infinite Campus
-
-**Tools:** Swift · TypeScript · JavaScript · Python · Java · C++
-
-**Outside of code and building:** I play and teach piano, play soccer, and draw
+### Projects
+- 📊 [Lumina Grades](https://github.com/a4git-hub/grade_calculator): live grade tracking and planning, ~100 users
+- 👁️ [NearWork](https://github.com/a4git-hub/NearWork): blink and screen distance measurement with ARKit
+- 🌫️ [AirSense](https://github.com/a4git-hub/airsense-breatheband): wearable air quality monitor
